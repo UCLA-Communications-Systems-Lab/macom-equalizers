@@ -1,0 +1,8 @@
+# Track only the MATLAB simulator and its data
+/*
+!/.gitignore
+!/matlab/
+!/info_bits/
+.DS_Store
+*.asv
+/info_bits/noise_fir_shortened.csv
